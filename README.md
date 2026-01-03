@@ -1,8 +1,8 @@
-<!-- ===================== HERO TYPING HEADER ===================== -->
 <p align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=34&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=950&lines=Hey%2C+I'm+Shaik+Mohammed+Affan!;Computer+Science+%7C+Data+Science+Enthusiast;AI+%26+Machine+Learning+Explorer;Aspiring+Data+Analyst;Welcome+to+My+GitHub+Profile!+🚀" 
-    alt="Typing SVG" 
+    src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/AI.gif"
+    width="320"
+    alt="AI Animation"
   />
 </p>
 
